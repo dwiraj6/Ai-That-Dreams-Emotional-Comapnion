@@ -58,7 +58,7 @@ export default function App() {
       <VisualizationMode />
 
       {/* Top-right: Audio Player, State Control & Clear Memory */}
-      <div className="absolute top-6 right-6 flex flex-col gap-2 z-30">
+      <div className="absolute top-4 right-4 flex flex-col gap-2 z-30 max-w-[320px]">
         <AudioPlayer />
         <ControlPanel />
         <button

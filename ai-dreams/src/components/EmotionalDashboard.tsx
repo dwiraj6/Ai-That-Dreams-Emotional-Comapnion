@@ -16,7 +16,7 @@ export default function EmotionalDashboard() {
     .slice(0, 5);
 
   return (
-    <div className="absolute bottom-6 right-6 w-80 bg-black/80 backdrop-blur-md rounded-2xl border border-white/10 p-4 shadow-2xl max-h-[500px] overflow-y-auto">
+    <div className="absolute bottom-6 right-6 w-80 bg-black/80 backdrop-blur-md rounded-2xl border border-white/10 p-4 shadow-2xl max-h-[350px] overflow-y-auto">
       <div className="flex items-center gap-2 mb-4">
         <Heart size={18} className="text-pink-400" />
         <h3 className="text-lg font-semibold text-white">Emotional Wellness</h3>

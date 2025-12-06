@@ -82,7 +82,7 @@ export default function AudioPlayer() {
 
       {/* Library */}
       {showLibrary && (
-        <div className="mt-2 bg-black/80 backdrop-blur-md rounded-xl border border-white/10 p-3 max-h-96 overflow-y-auto shadow-xl">
+        <div className="mt-2 bg-black/80 backdrop-blur-md rounded-xl border border-white/10 p-3 max-h-64 overflow-y-auto shadow-xl">
           <p className="text-xs text-white/60 mb-3">
             {currentEmotion ? `Recommended for ${currentEmotion}` : 'All tracks'}
           </p>

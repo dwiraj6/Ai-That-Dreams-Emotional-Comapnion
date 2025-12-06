@@ -175,6 +175,11 @@ export const useAIStore = create<AIStore>()(
           connections: [],
           memoryTrigger: 0,
           clearSignal: Date.now(),
+          emotionalHistory: [],
+          feedbackHistory: [],
+          currentEmotion: null,
+          dreams: [],
+          currentDream: null,
         });
       },
 

@@ -25,10 +25,19 @@ export default function EmotionalChat() {
   const recordEmotion = useAIStore(s => s.recordEmotion);
   const recordFeedback = useAIStore(s => s.recordFeedback);
   const addMemory = useAIStore(s => s.addMemory);
+  const clearSignal = useAIStore(s => s.clearSignal);
 
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages]);
+
+  // Clear chat when clearSignal changes
+  useEffect(() => {
+    if (clearSignal > 0) {
+      setMessages([]);
+      setInput('');
+    }
+  }, [clearSignal]);
 
   const handleSend = async () => {
     if (!input.trim() || loading) return;
