@@ -29,10 +29,14 @@ Unlike typical chatbots, this AI **remembers you**, **evolves through dreams**, 
 
 ## ✨ Key Features
 
-### 🎭 Real-Time Emotion Detection
+### 🎭 Advanced Real-Time Emotion Detection
 - Automatically detects: **sad**, **anxious**, **stressed**, **angry**, **lonely**, **excited**, **calm**, **neutral**
-- 100+ keyword patterns for accurate detection
+- **400+ keyword patterns** for comprehensive coverage
+- **150+ context-aware phrases** for accurate detection
 - Confidence scoring and intensity tracking
+- Understands relationships, breakups, proposals, compliments, achievements
+- Detects negation ("not good" → sad)
+- Analyzes punctuation and question patterns
 
 ### 💚 Intelligent Emotional Responses
 - Empathetic, gentle listening
@@ -81,8 +85,8 @@ Unlike typical chatbots, this AI **remembers you**, **evolves through dreams**, 
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/lochandwiraj/ai-dreams-emotional-companion.git
-cd ai-dreams-emotional-companion
+git clone https://github.com/dwiraj6/Ai-That-Dreams-Emotional-Comapnion.git
+cd Ai-That-Dreams-Emotional-Comapnion
 ```
 
 2. **Install dependencies**
@@ -113,9 +117,17 @@ Navigate to `http://localhost:5173`
 
 ### 💬 Chat with the AI
 1. Type how you're feeling in the chat box (bottom-left)
-2. The AI automatically detects your emotion
-3. Receive empathetic responses with suggestions
+2. The AI **automatically detects your emotion** from your message
+3. Receive empathetic, context-aware responses
 4. Give feedback with 👍 or 👎 to help it learn
+
+**Examples of what it detects:**
+- "My girlfriend broke up with me" → **Sad** 💔
+- "She proposed to me!" → **Excited** 💍
+- "I'm so worried about the exam" → **Anxious** 😰
+- "Someone said I look handsome" → **Excited** 🌟
+- "I have too much work" → **Stressed** 😫
+- "I feel so alone" → **Lonely** 😔
 
 ### 🎵 Therapeutic Audio
 1. Click **Therapeutic Audio** (top-right)
@@ -138,12 +150,12 @@ Navigate to `http://localhost:5173`
 5. Ask: "What did you dream about?"
 
 ### 🎮 AI System Control (Top-Right)
-- **Dreaming** - Force dream state
-- **Drowsy** - Make AI sleepy
-- **Awake** - Active state
-- **Waking** - Transition state
+- **Dreaming** - Force dream state (light purple visualization)
+- **Drowsy** - Make AI sleepy (blue particles)
+- **Awake** - Active state (cyan particles)
+- **Waking** - Transition state (orange particles)
 - **Toggle Dream** - Wake AI early
-- **Clear Memory** - Reset all data
+- **🧹 Clear Memory** - Reset all data (chat, emotions, memories, dreams)
 
 ### 📊 Emotional Dashboard (Bottom-Right)
 - View recent emotional timeline
@@ -233,16 +245,63 @@ Changes:
 
 ## 🎨 Features in Detail
 
+### 🎭 Emotion Detection - The Heart of the System
+
+Our emotion detection is one of the most comprehensive available, with:
+
+**📊 Coverage:**
+- 400+ emotion keywords
+- 150+ context-aware phrase patterns
+- 8 distinct emotional states
+- Multi-language expression support
+
+**🧠 Intelligence:**
+- **Relationship scenarios**: Detects breakups, proposals, dating, compliments
+- **Life events**: Recognizes achievements, failures, celebrations, losses
+- **Sentiment analysis**: Understands negation, intensity, context
+- **Pattern matching**: Identifies emotional phrases beyond single words
+
+**💡 Examples:**
+
+| Your Message | Detected Emotion | Why |
+|-------------|------------------|-----|
+| "My girlfriend broke up with me" | **Sad** 💔 | Relationship loss pattern |
+| "She proposed to me!" | **Excited** 💍 | Proposal/engagement pattern |
+| "What if I fail the exam?" | **Anxious** 😰 | "What if" worry pattern |
+| "Someone said I look handsome" | **Excited** 🌟 | Compliment received |
+| "I have too much work to do" | **Stressed** 😫 | Overwhelm pattern |
+| "I feel so alone" | **Lonely** 😔 | Isolation expression |
+| "I'm so fed up with this" | **Angry** 😠 | Frustration pattern |
+| "I feel at peace" | **Calm** 😌 | Tranquility expression |
+
 ### Emotion Detection
-Uses 100+ keyword patterns across 8 emotions:
-- **Sad**: depressed, heartbroken, devastated, grief, etc.
-- **Anxious**: worried, panic, terrified, on edge, etc.
-- **Stressed**: overwhelmed, burnout, exhausted, etc.
-- **Angry**: furious, irritated, enraged, etc.
-- **Lonely**: isolated, abandoned, forgotten, etc.
-- **Excited**: thrilled, ecstatic, pumped, etc.
-- **Calm**: peaceful, relaxed, centered, etc.
-- **Neutral**: normal, regular, ordinary, etc.
+Uses **400+ keyword patterns** and **150+ context patterns** across 8 emotions:
+
+- **Sad**: Breakups, loss, crying, heartbreak, disappointment, grief
+  - Detects: "broke up", "left me", "feel terrible", "relationship ended"
+- **Anxious**: Worry, panic, fear, overthinking, uncertainty
+  - Detects: "what if", "worried about", "can't stop thinking", "freaking out"
+- **Stressed**: Overwhelm, exhaustion, deadlines, burnout
+  - Detects: "too much", "can't handle", "breaking down", "so tired"
+- **Angry**: Frustration, rage, resentment, fed up
+  - Detects: "pissed off", "sick of", "can't believe", "so annoying"
+- **Lonely**: Isolation, abandonment, emptiness, rejection
+  - Detects: "no one", "all alone", "nobody cares", "feel empty"
+- **Excited**: Joy, proposals, compliments, achievements, success
+  - Detects: "she proposed", "got the job", "you look good", "I'm so happy"
+- **Calm**: Peace, relaxation, contentment, okay states
+  - Detects: "feel calm", "at peace", "I'm okay", "relaxed"
+- **Neutral**: Normal, regular, ordinary states
+  - Detects: "nothing special", "same old", "whatever"
+
+**Advanced Features:**
+- Context-aware phrase detection (e.g., "my girlfriend broke up" → sad)
+- Negation understanding (e.g., "not good" → sad)
+- Punctuation analysis for intensity
+- Question pattern detection for anxiety
+- Relationship scenarios (breakups, proposals, dating)
+- Compliments & praise detection
+- Achievement & milestone recognition
 
 ### Audio Library
 - **Ambient**: Peaceful Pad, Deep Space
@@ -411,8 +470,8 @@ This project explores **emotional AI**, **persistent intelligence**, **symbolic 
 
 ## 📞 Contact & Support
 
-- **Issues**: [GitHub Issues](https://github.com/lochandwiraj/ai-dreams-emotional-companion/issues)
-- **Email**: lochandwiraj@gmail.com
+- **Issues**: [GitHub Issues](https://github.com/dwiraj6/Ai-That-Dreams-Emotional-Comapnion/issues)
+- **Email**: dwiraj06@gmail.com
 
 ---
 
